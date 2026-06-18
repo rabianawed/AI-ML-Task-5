@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+# datasets
+empatheticdialogues/
+
+# model outputs
+mental_health_chatbot_checkpoints/
+mental_health_chatbot_model/
+
+.ipynb_checkpoints/
